@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Julee&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Shadows+Into+Light&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav>
+        <img src="images/ecommerceLogo.webp" alt="logo">
+        <input type="search" id="search" placeholder="Search for an Item">
+        <ul>
+            <li><a href="#" id="Home" onclick="data()"><i class="fa-solid fa-house"></i></a></li>
+            <li><a href="#" id="cart" onclick="showCart()"><i class="fa-solid fa-cart-shopping"></i></a></li>
+
+        </ul>
+    </nav>
+
+    <div class="banner-section" id="banner">
+        <img src="images/banner1.jpg" alt="banner" id="banner-image">
+    </div>
+    <h1 id="categoryTag">Categories</h1>
+    <div id="categoryProducts">
+        <div id="categoryEachProducts">
+            <img src="" alt="">
+            <p id="categoryName"></p>
+        </div>
+    </div>
+
+    <h1 id="productsTag">Products</h1>
+    <div class="products" id="Products">
+        <!-- <div id="eachPoduct">
+            <img src="/avnassemble2024001_cover.jpg" alt="" id="eachProductImage">
+            <p id="eachPoductPrice">100$</p>
+            <p id="eachPoductName">Uspolo shirt</p>
+            <p id="itemName">T-SHIRT</p>
+        </div> -->
+    </div>
+    <div id="productsDetails">
+        <div id="leftSide">
+            <img src="images/banner1.jpg" alt="" id="productsDetailsImage">
+        </div>
+        <div id="rightSide">
+            <p id="productsDetailsDescription"></p>
+            <p id="eachPoductPrice">$</p>
+            <p id="eachPoductName"></p>
+            <p id="productsDetailsItemName"></p>
+            <div id="buttons">
+                <button id="addToCart">Add to Cart</button>
+                <button id="buyNow">Buy Now</button>
+            </div>
+        </div>
+    </div>
+
+    <h1 id="cartTag">Cart</h1>
+    <h1 id="cartTotalMoney">0</h1>
+    <div id="AllcartItems">
+        <!-- <div class="eachItem">
+            <img src="images/ecommerceLogo.webp" alt="" id="cartImage">
+            <p id="cartItemName">T-shirt</p>
+            <p id="cartItemPrice">$100</p>
+            <button class="remove">Remove</button>
+            <button class="BuyNow">Buy Now</button>
+        </div> -->
+    </div>
+    <script src="JavaScript.js"></script>
+</body>
+
+</html>
